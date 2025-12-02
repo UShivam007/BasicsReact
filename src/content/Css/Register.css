@@ -1,0 +1,14 @@
+.form-group{
+    width: 90%;
+    height: 60px;
+    background-color: gray;
+    padding: 3px;
+    margin-top: 2px;
+    text-align: center;
+    margin-left: 20px;
+    border-radius: 20px;
+}
+button{
+    color: white;
+    background-color: rgb(20, 111, 230);
+}
