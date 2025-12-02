@@ -2,15 +2,12 @@ import React, { useEffect, useState } from 'react'
 import { useDispatch } from 'react-redux';
 import { addProduct } from '../redux/slice/cartSlice';
 import axios from 'axios';
-
+import './Css/Product.css'
 
 const Products = () => {
-  const dispatch =   useDispatch();
 
-  
-  const [product,setProduct] = useState([]);
+const [product,setProduct] = useState([]);
     
-  
   useEffect(()=>{
       getfetch()
     },[]);
@@ -25,9 +22,6 @@ const Products = () => {
         console.log(error)
       }
     }
-
-
-
 
   return (
 <div style={{height:'1020px'}}>
@@ -45,17 +39,10 @@ export default Products;
 
 
 
-
-
-
-
-
-
-
-
-
 export const ProductCard = ({products}) => {
 //  {console.log('product in Props',products)}
+
+  const dispatch =   useDispatch();
   return(
      <div className="box">
 
