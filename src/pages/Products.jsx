@@ -3,6 +3,7 @@ import { useDispatch } from 'react-redux';
 import { addProduct } from '../redux/slice/cartSlice';
 import axios from 'axios';
 import './Css/Product.css'
+import { useNavigate } from 'react-router';
 
 const Products = () => {
 
@@ -42,12 +43,19 @@ export default Products;
 export const ProductCard = ({products}) => {
 //  {console.log('product in Props',products)}
 
-  const dispatch =   useDispatch();
-  return(
+const dispatch = useDispatch();
+  
+ const navigate =  useNavigate();
+
+ const goToDetails = () => {
+    navigate(`/product/${products.id}`);
+  }
+
+ return(
      <div className="box">
 
       {/* Product Image */}
-      <div className="image">
+      <div className="image" onClick={goToDetails} style={{cursor:'pointer'}}>
         <img
           src={products.image}
           alt={products.title}
@@ -83,10 +91,10 @@ export const ProductCard = ({products}) => {
          <p className="">${products.price}</p>
 
         <div className="button">
-          <button className="btn btn-primary btn-sm rounded-lg px-4 py-2">
+          <button className="btn btn-primary btn-sm rounded-lg px-4 py-2 rounded-4">
             Buy Now
           </button>
-          <button className="btn btn-primary btn-sm rounded-lg px-4 py-2"
+          <button className="btn btn-primary btn-sm rounded-lg px-4 py-2 rounded-4"
           onClick={()=> dispatch(addProduct(products))}>
             Add to Cart
           </button>

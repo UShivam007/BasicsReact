@@ -11,19 +11,19 @@ import Fotter from './content/Footer';
 const App = () => {
  const location = useLocation();
  const locate = ["/login","/register"];
-                                    //location.pathname (a string) with locate (an array).
+                                 //location.pathname (a string) with locate (an array).
   return (
     <div style={{height:"1000px"}}>
       <ToastContainer />
       <Navbar />
       <Outlet />
 
-      {/* { location.pathname !== locate  && <Fotter/> } */}
+    {/* { location.pathname !== locate  && <Fotter/> } */}
 
 <div className='mt-3'>
  {!locate.includes(location.pathname) && <Fotter />}
 </div>
-     
+
 
       {/* <div className='mx-auto table-bordered text-center p-4'>
         <table class="table table-danger">
@@ -65,7 +65,6 @@ const App = () => {
           </tbody>
         </table>
       </div> */}
-
 
 
     </div>

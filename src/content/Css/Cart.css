@@ -38,7 +38,7 @@
 .drawer-header {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-start;
 }
 
 .close-btn {
@@ -49,11 +49,17 @@
 }
 
 /* Cart item */
+.Cartitem{
+  background: #a09e9e;
+  border: 2px solid #f84f4f;
+}
+
+/* Cart item */
 .cart-item {
   display: flex;
+  justify-content: center;
   gap: 15px;
-  padding: 10px 0;
-  border-bottom: 1px solid #ddd;
+  padding: 8px 0;
 }
 
 /* Button */

@@ -1,8 +1,15 @@
 .list{
     list-style-type: none;
 }
+.table {
+  border: 1px solid black;
+  border-collapse: collapse;
+  width: 100%;
+}
 
-.table{
-    border: 2px solid black;
-    border-right: black 1px solid;
+.table th,
+.table td {
+  border: 1px solid black;
+  padding: 8px;
+  text-align: left;
 }

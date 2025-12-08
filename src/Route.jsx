@@ -9,6 +9,8 @@ import NotFound from "./pages/NotFound";
 import Clock from "./content/Clock";
 import Login from "./content/Login";
 import Register from "./content/Register";
+import Param from "./pages/Param";
+import ProductDetails from "./pages/ProductDetails";
 
 const router = createBrowserRouter([
     {
@@ -25,7 +27,7 @@ const router = createBrowserRouter([
                 element:<About/>
             },
             {
-                path:"/contact",
+                path:"/contact/:name?",
                 element:<Contact />
             },
             {
@@ -35,6 +37,10 @@ const router = createBrowserRouter([
             {
                 path:"/product",
                 element:<Products/>
+            },
+            {
+                path:"/product/:id?",
+                element:<ProductDetails />
             },
             {
                 path:"/clock",
@@ -48,7 +54,7 @@ const router = createBrowserRouter([
                 path:"/register",
                 element:<Register />
             }
-        ]
+    ]
     },
     {
         path:"*",

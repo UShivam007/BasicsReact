@@ -28,7 +28,6 @@ const Contact = () => {
   }
   change();
   
-
   function changeUser(){
     setUser(prev => prev === "Ram" ? "Shri Ram" : "Ram");
   }

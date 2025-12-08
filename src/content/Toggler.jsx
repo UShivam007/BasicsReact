@@ -4,8 +4,7 @@ import { ThemeContext } from './ThemeContext';
 
 
 
-const Toggler = () => {
-    
+const Toggler = () => {  
 const {setDarkTheme} = useContext(ThemeContext);
 
 function gravity(){

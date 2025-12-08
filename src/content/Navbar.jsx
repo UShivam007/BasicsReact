@@ -8,6 +8,7 @@ import Cart from "./Cart";
 const Navbar = () =>{
 
 const products = useSelector((state)=> state.cart.value);
+
 const  [isCart,setisCart] = useState(false)
 
 

@@ -9,17 +9,17 @@ const Effect = () => {
     setName("Shri Raghunandan Ram");
     input.current.focus();        // focus back to input (optional)
     input.current.style.color ="red";
+    // input.current.style.outline = "1px solid green";
   };
 
   const hide = ()=>{
-    // input.current.style.visibility =
-    // input.current.style.visibility === "hidden" ? "visible" : "hidden" ;
+    input.current.style.visibility = (input.current.style.visibility === "hidden" ? "visible" : "hidden" );
 
-    if(input.current.style.display !== "none"){
-      input.current.style.display = "none";
-    }
-    else
-      input.current.style.display = "inline";
+    // if(input.current.style.display !== "none"){
+    //   input.current.style.display = "none";
+    // }
+    // else
+    //   input.current.style.display = "inline";
   }
 
   return (

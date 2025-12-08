@@ -12,7 +12,7 @@ import { Provider } from 'react-redux'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <Provider store={store}>
-      <ThemeContextHolder >
+      <ThemeContextHolder>
         <RouterProvider router={router}>
           <App />
         </RouterProvider>

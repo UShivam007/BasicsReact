@@ -140,7 +140,7 @@ const Service = () => {
       Service
       <div><h1>Fetched Data through API</h1>
         {/* {console.log(data)} */}
-        <table className='table'>
+        <table className='table' style={{border:"1"}}>
           <thead >
             <tr className='table'>
               <th>Name</th>
