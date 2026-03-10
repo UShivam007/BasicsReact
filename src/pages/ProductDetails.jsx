@@ -16,9 +16,9 @@ function ProductDetails() {
           setProduct(data);
         };
         fetchProduct();
-
       }, [id]);
 
+      
       if (!product) {
         return <div>Loading product details...</div>;
       }
@@ -26,7 +26,7 @@ function ProductDetails() {
       
 
       return (
-        <div style={{ padding: "20px" }}>
+      <div style={{ padding: "20px" }}>
       <h1>{product.title}</h1>
 
       <img src={product.image} alt={product.title} width="200" />
